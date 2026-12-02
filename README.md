@@ -53,7 +53,7 @@ Doctor dashboard shows the booking as paid
 | Messaging | Twilio WhatsApp Business API, Meta-approved content templates |
 | AI (chat) | Groq (Llama) for WhatsApp replies |
 | AI (voice) | OpenAI (gpt-4.1-mini, gpt-4o-mini-transcribe), Azure Speech, LiveKit |
-| Payments | PayFast (Pakistan) payment links + webhook confirmation |
+| Payments | PayFast (Pakistan) payment links + PayFast integration (sandbox-tested) |
 | Frontend | Static site on Vercel |
 | Security / DNS | Cloudflare (SSL, DNS, WAF) |
 
