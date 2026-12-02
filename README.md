@@ -71,8 +71,17 @@ Sole developer: requirements with the doctor, architecture, backend, integration
 
 ## Screenshots
 
-_Add 2–3 screenshots here from test bookings only (no patient data):_
-_WhatsApp booking chat · payment confirmation · dashboard with a test booking._
+**HAPS website (haps.pk)**
+
+![HAPS website](screenshots/haps-home.png)
+
+**Payments**
+
+![HAPS payments](screenshots/haps-payments.png)
+
+**Bookings (test data)**
+
+![HAPS bookings](screenshots/haps-bookings.png)
 
 ---
 
